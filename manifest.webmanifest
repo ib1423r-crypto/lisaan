@@ -1,0 +1,18 @@
+{
+  "name": "LISAAN — لسان",
+  "short_name": "لسان",
+  "description": "Learn Arabic: lessons, alphabet, flashcards, grammar, listening and stories.",
+  "id": "./",
+  "start_url": "./#home",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#F8F7F2",
+  "theme_color": "#0D9488",
+  "categories": ["education"],
+  "icons": [
+    {"src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
+    {"src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"},
+    {"src": "icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ]
+}
